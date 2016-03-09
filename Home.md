@@ -1,0 +1,1 @@
+wine ~/.wine/drive_c/Python27/python.exe -m PyInstaller --noconfirm --log-level=WARN --onefile --nowindow Main.py
